@@ -1,0 +1,3157 @@
+{
+  "baseline": "dd8b06d766f3f5a71dc987dcef9fe282e6f1dc6a",
+  "roomSha256": "7a2312a3bfcb795441e43a9f6566131694e3ba83fbdf6a5029379fd756eeec3e",
+  "scope": "Actual fixture buffers, transform/render state and material graph; fixed test texture, no pixel claim.",
+  "primitiveCounts": {
+    "canopy": 58,
+    "studio": 128
+  },
+  "allocationCounts": {
+    "canopy": 71,
+    "studio": 160
+  },
+  "snapshots": {
+    "canopy": {
+      "meshes": [
+        {
+          "name": "obCanopyDiffuser",
+          "matrix": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            2.220446049250313e-16,
+            1,
+            0,
+            0,
+            -1,
+            2.220446049250313e-16,
+            0,
+            0,
+            1.02,
+            0,
+            1
+          ],
+          "matrixWorld": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            2.220446049250313e-16,
+            1,
+            0,
+            0,
+            -1,
+            2.220446049250313e-16,
+            0,
+            0,
+            1.02,
+            0,
+            1
+          ],
+          "renderOrder": 0,
+          "layers": 1,
+          "visible": true,
+          "castShadow": false,
+          "receiveShadow": false,
+          "frustumCulled": true,
+          "userData": {
+            "obVenueClass": "fixture"
+          },
+          "material": 0,
+          "geometry": {
+            "type": "BoxGeometry",
+            "attributes": {
+              "position": {
+                "itemSize": 3,
+                "count": 24,
+                "normalized": false,
+                "usage": 35044,
+                "gpuType": 1015,
+                "arrayType": "Float32Array",
+                "byteLength": 288,
+                "sha256": "514b637b8284acda30e2248355456a8aa5f469ac2b1185c3dacf535bf0fd02cf"
+              },
+              "normal": {
+                "itemSize": 3,
+                "count": 24,
+                "normalized": false,
+                "usage": 35044,
+                "gpuType": 1015,
+                "arrayType": "Float32Array",
+                "byteLength": 288,
+                "sha256": "cf38d80691f04d52b9686807b830aec77584c7ecdc0ceed56144923548dd5593"
+              },
+              "uv": {
+                "itemSize": 2,
+                "count": 24,
+                "normalized": false,
+                "usage": 35044,
+                "gpuType": 1015,
+                "arrayType": "Float32Array",
+                "byteLength": 192,
+                "sha256": "9acbda3fe508de1f96b8f061ef5888cfba15a3e6ae752467e73665e4dfe3182a"
+              },
+              "color": {
+                "itemSize": 3,
+                "count": 24,
+                "normalized": false,
+                "usage": 35044,
+                "gpuType": 1015,
+                "arrayType": "Float32Array",
+                "byteLength": 288,
+                "sha256": "2e08423c553c4b3bdbcc834963345006458f4b585460b73b6c7f97c3f27e087e"
+              }
+            },
+            "index": {
+              "itemSize": 1,
+              "count": 36,
+              "normalized": false,
+              "usage": 35044,
+              "gpuType": 1015,
+              "arrayType": "Uint16Array",
+              "byteLength": 72,
+              "sha256": "7d2c65fffb490f18b89d5d949a36ac6fe37f052789bdc3ad49759abb3ecd0898"
+            },
+            "groups": [
+              {
+                "count": 6,
+                "materialIndex": 0,
+                "start": 0
+              },
+              {
+                "count": 6,
+                "materialIndex": 1,
+                "start": 6
+              },
+              {
+                "count": 6,
+                "materialIndex": 2,
+                "start": 12
+              },
+              {
+                "count": 6,
+                "materialIndex": 3,
+                "start": 18
+              },
+              {
+                "count": 6,
+                "materialIndex": 4,
+                "start": 24
+              },
+              {
+                "count": 6,
+                "materialIndex": 5,
+                "start": 30
+              }
+            ],
+            "drawRange": {
+              "count": "Infinity",
+              "start": 0
+            },
+            "morphTargetsRelative": false,
+            "morphAttributes": {}
+          }
+        },
+        {
+          "name": "obCanopyHousing",
+          "matrix": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1.02,
+            0,
+            1
+          ],
+          "matrixWorld": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1.02,
+            0,
+            1
+          ],
+          "renderOrder": 0,
+          "layers": 1,
+          "visible": true,
+          "castShadow": false,
+          "receiveShadow": false,
+          "frustumCulled": true,
+          "userData": {
+            "obVenueClass": "fixture"
+          },
+          "material": 1,
+          "geometry": {
+            "type": "BufferGeometry",
+            "attributes": {
+              "position": {
+                "itemSize": 3,
+                "count": 360,
+                "normalized": false,
+                "usage": 35044,
+                "gpuType": 1015,
+                "arrayType": "Float32Array",
+                "byteLength": 4320,
+                "sha256": "09223fdb09df0cfb313c97edfad2968729be4d9da522ca6860a1b7dea6ca1add"
+              },
+              "normal": {
+                "itemSize": 3,
+                "count": 360,
+                "normalized": false,
+                "usage": 35044,
+                "gpuType": 1015,
+                "arrayType": "Float32Array",
+                "byteLength": 4320,
+                "sha256": "245668389087d29ce97fd5c02b31ee93738fcfe1850a92d58a4468d466a7c7db"
+              },
+              "uv": {
+                "itemSize": 2,
+                "count": 360,
+                "normalized": false,
+                "usage": 35044,
+                "gpuType": 1015,
+                "arrayType": "Float32Array",
+                "byteLength": 2880,
+                "sha256": "cc95e0cc8da8c5c2a7d01f2d35b58d27154304d8c4f43fa8fc9e1b8ffd030377"
+              }
+            },
+            "index": {
+              "itemSize": 1,
+              "count": 564,
+              "normalized": false,
+              "usage": 35044,
+              "gpuType": 1015,
+              "arrayType": "Uint16Array",
+              "byteLength": 1128,
+              "sha256": "206b41f20e0639fafd8e759348a20c4c6fad7fa59579bdac2091dc2816efff66"
+            },
+            "groups": [],
+            "drawRange": {
+              "count": "Infinity",
+              "start": 0
+            },
+            "morphTargetsRelative": false,
+            "morphAttributes": {}
+          }
+        },
+        {
+          "name": "obCanopySuspensionLeftFront",
+          "matrix": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "matrixWorld": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "renderOrder": 0,
+          "layers": 1,
+          "visible": true,
+          "castShadow": false,
+          "receiveShadow": false,
+          "frustumCulled": true,
+          "userData": {
+            "obVenueClass": "fixture"
+          },
+          "material": 2,
+          "geometry": {
+            "type": "BufferGeometry",
+            "attributes": {
+              "position": {
+                "itemSize": 3,
+                "count": 636,
+                "normalized": false,
+                "usage": 35044,
+                "gpuType": 1015,
+                "arrayType": "Float32Array",
+                "byteLength": 7632,
+                "sha256": "d824717b292717bc5c975d3e8ad6c853ff2da47270f715378187e5f26544d906"
+              },
+              "normal": {
+                "itemSize": 3,
+                "count": 636,
+                "normalized": false,
+                "usage": 35044,
+                "gpuType": 1015,
+                "arrayType": "Float32Array",
+                "byteLength": 7632,
+                "sha256": "16e6f37a90fff00b7dc7fab9ea9e624717c5522a32591f94cff0deb160151feb"
+              },
+              "uv": {
+                "itemSize": 2,
+                "count": 636,
+                "normalized": false,
+                "usage": 35044,
+                "gpuType": 1015,
+                "arrayType": "Float32Array",
+                "byteLength": 5088,
+                "sha256": "d1293adf2110465c90bd958ca2b90887bda7ac009629f1ef28edeaab4e2cdc0b"
+              }
+            },
+            "index": {
+              "itemSize": 1,
+              "count": 1824,
+              "normalized": false,
+              "usage": 35044,
+              "gpuType": 1015,
+              "arrayType": "Uint16Array",
+              "byteLength": 3648,
+              "sha256": "9b816ad82a2963ea7d48994527807c5c4d0097521d70df304cad6fa5f7216d68"
+            },
+            "groups": [],
+            "drawRange": {
+              "count": "Infinity",
+              "start": 0
+            },
+            "morphTargetsRelative": false,
+            "morphAttributes": {}
+          }
+        },
+        {
+          "name": "obCanopySuspensionLeftRear",
+          "matrix": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "matrixWorld": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "renderOrder": 0,
+          "layers": 1,
+          "visible": true,
+          "castShadow": false,
+          "receiveShadow": false,
+          "frustumCulled": true,
+          "userData": {
+            "obVenueClass": "fixture"
+          },
+          "material": 2,
+          "geometry": {
+            "type": "BufferGeometry",
+            "attributes": {
+              "position": {
+                "itemSize": 3,
+                "count": 636,
+                "normalized": false,
+                "usage": 35044,
+                "gpuType": 1015,
+                "arrayType": "Float32Array",
+                "byteLength": 7632,
+                "sha256": "6a95e97e5490fb99d40da354d891761ab49dfc6d0b96d22242116a6241a1e06d"
+              },
+              "normal": {
+                "itemSize": 3,
+                "count": 636,
+                "normalized": false,
+                "usage": 35044,
+                "gpuType": 1015,
+                "arrayType": "Float32Array",
+                "byteLength": 7632,
+                "sha256": "16e6f37a90fff00b7dc7fab9ea9e624717c5522a32591f94cff0deb160151feb"
+              },
+              "uv": {
+                "itemSize": 2,
+                "count": 636,
+                "normalized": false,
+                "usage": 35044,
+                "gpuType": 1015,
+                "arrayType": "Float32Array",
+                "byteLength": 5088,
+                "sha256": "d1293adf2110465c90bd958ca2b90887bda7ac009629f1ef28edeaab4e2cdc0b"
+              }
+            },
+            "index": {
+              "itemSize": 1,
+              "count": 1824,
+              "normalized": false,
+              "usage": 35044,
+              "gpuType": 1015,
+              "arrayType": "Uint16Array",
+              "byteLength": 3648,
+              "sha256": "9b816ad82a2963ea7d48994527807c5c4d0097521d70df304cad6fa5f7216d68"
+            },
+            "groups": [],
+            "drawRange": {
+              "count": "Infinity",
+              "start": 0
+            },
+            "morphTargetsRelative": false,
+            "morphAttributes": {}
+          }
+        },
+        {
+          "name": "obCanopySuspensionRightFront",
+          "matrix": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "matrixWorld": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "renderOrder": 0,
+          "layers": 1,
+          "visible": true,
+          "castShadow": false,
+          "receiveShadow": false,
+          "frustumCulled": true,
+          "userData": {
+            "obVenueClass": "fixture"
+          },
+          "material": 2,
+          "geometry": {
+            "type": "BufferGeometry",
+            "attributes": {
+              "position": {
+                "itemSize": 3,
+                "count": 636,
+                "normalized": false,
+                "usage": 35044,
+                "gpuType": 1015,
+                "arrayType": "Float32Array",
+                "byteLength": 7632,
+                "sha256": "37892793cd401fe2d728217ab68c908466155e4413e112615fc1d7838adad8af"
+              },
+              "normal": {
+                "itemSize": 3,
+                "count": 636,
+                "normalized": false,
+                "usage": 35044,
+                "gpuType": 1015,
+                "arrayType": "Float32Array",
+                "byteLength": 7632,
+                "sha256": "16e6f37a90fff00b7dc7fab9ea9e624717c5522a32591f94cff0deb160151feb"
+              },
+              "uv": {
+                "itemSize": 2,
+                "count": 636,
+                "normalized": false,
+                "usage": 35044,
+                "gpuType": 1015,
+                "arrayType": "Float32Array",
+                "byteLength": 5088,
+                "sha256": "d1293adf2110465c90bd958ca2b90887bda7ac009629f1ef28edeaab4e2cdc0b"
+              }
+            },
+            "index": {
+              "itemSize": 1,
+              "count": 1824,
+              "normalized": false,
+              "usage": 35044,
+              "gpuType": 1015,
+              "arrayType": "Uint16Array",
+              "byteLength": 3648,
+              "sha256": "9b816ad82a2963ea7d48994527807c5c4d0097521d70df304cad6fa5f7216d68"
+            },
+            "groups": [],
+            "drawRange": {
+              "count": "Infinity",
+              "start": 0
+            },
+            "morphTargetsRelative": false,
+            "morphAttributes": {}
+          }
+        },
+        {
+          "name": "obCanopySuspensionRightRear",
+          "matrix": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "matrixWorld": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "renderOrder": 0,
+          "layers": 1,
+          "visible": true,
+          "castShadow": false,
+          "receiveShadow": false,
+          "frustumCulled": true,
+          "userData": {
+            "obVenueClass": "fixture"
+          },
+          "material": 2,
+          "geometry": {
+            "type": "BufferGeometry",
+            "attributes": {
+              "position": {
+                "itemSize": 3,
+                "count": 636,
+                "normalized": false,
+                "usage": 35044,
+                "gpuType": 1015,
+                "arrayType": "Float32Array",
+                "byteLength": 7632,
+                "sha256": "f1db53b19d98969b529df0da35a34c7e18996a5ad2b322499c2e8971e5a1e48b"
+              },
+              "normal": {
+                "itemSize": 3,
+                "count": 636,
+                "normalized": false,
+                "usage": 35044,
+                "gpuType": 1015,
+                "arrayType": "Float32Array",
+                "byteLength": 7632,
+                "sha256": "16e6f37a90fff00b7dc7fab9ea9e624717c5522a32591f94cff0deb160151feb"
+              },
+              "uv": {
+                "itemSize": 2,
+                "count": 636,
+                "normalized": false,
+                "usage": 35044,
+                "gpuType": 1015,
+                "arrayType": "Float32Array",
+                "byteLength": 5088,
+                "sha256": "d1293adf2110465c90bd958ca2b90887bda7ac009629f1ef28edeaab4e2cdc0b"
+              }
+            },
+            "index": {
+              "itemSize": 1,
+              "count": 1824,
+              "normalized": false,
+              "usage": 35044,
+              "gpuType": 1015,
+              "arrayType": "Uint16Array",
+              "byteLength": 3648,
+              "sha256": "9b816ad82a2963ea7d48994527807c5c4d0097521d70df304cad6fa5f7216d68"
+            },
+            "groups": [],
+            "drawRange": {
+              "count": "Infinity",
+              "start": 0
+            },
+            "morphTargetsRelative": false,
+            "morphAttributes": {}
+          }
+        },
+        {
+          "name": "obCanopyPower",
+          "matrix": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "matrixWorld": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "renderOrder": 0,
+          "layers": 1,
+          "visible": true,
+          "castShadow": false,
+          "receiveShadow": false,
+          "frustumCulled": true,
+          "userData": {
+            "obVenueClass": "fixture"
+          },
+          "material": 3,
+          "geometry": {
+            "type": "CylinderGeometry",
+            "attributes": {
+              "position": {
+                "itemSize": 3,
+                "count": 52,
+                "normalized": false,
+                "usage": 35044,
+                "gpuType": 1015,
+                "arrayType": "Float32Array",
+                "byteLength": 624,
+                "sha256": "d53022d238a0bf7db49d296526f34b75a40feef3f2b64ef7cbdfd791431dcdad"
+              },
+              "normal": {
+                "itemSize": 3,
+                "count": 52,
+                "normalized": false,
+                "usage": 35044,
+                "gpuType": 1015,
+                "arrayType": "Float32Array",
+                "byteLength": 624,
+                "sha256": "0e607835a9f23d731bf7675c1ef7f71ce3cade463a138ac03fd0f623048e65a0"
+              },
+              "uv": {
+                "itemSize": 2,
+                "count": 52,
+                "normalized": false,
+                "usage": 35044,
+                "gpuType": 1015,
+                "arrayType": "Float32Array",
+                "byteLength": 416,
+                "sha256": "cde7cec871099154597e8fb4bd957b0d5377e52821b98f4ef633ae7bea61b66b"
+              }
+            },
+            "index": {
+              "itemSize": 1,
+              "count": 96,
+              "normalized": false,
+              "usage": 35044,
+              "gpuType": 1015,
+              "arrayType": "Uint16Array",
+              "byteLength": 192,
+              "sha256": "950584f6409a7f4ed763b12b4c85d2157265b271a0823deb0ff61232fe31cdab"
+            },
+            "groups": [
+              {
+                "count": 48,
+                "materialIndex": 0,
+                "start": 0
+              },
+              {
+                "count": 24,
+                "materialIndex": 1,
+                "start": 48
+              },
+              {
+                "count": 24,
+                "materialIndex": 2,
+                "start": 72
+              }
+            ],
+            "drawRange": {
+              "count": "Infinity",
+              "start": 0
+            },
+            "morphTargetsRelative": false,
+            "morphAttributes": {}
+          }
+        }
+      ],
+      "materials": [
+        {
+          "blendColor": 0,
+          "color": 16777215,
+          "envMapRotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "images": [
+            {
+              "url": {
+                "data": [
+                  255,
+                  255,
+                  255,
+                  255
+                ],
+                "height": 1,
+                "type": "Uint8Array",
+                "width": 1
+              },
+              "uuid": "uuid-0"
+            }
+          ],
+          "map": "uuid-1",
+          "metadata": {
+            "generator": "Material.toJSON",
+            "type": "Material",
+            "version": 4.6
+          },
+          "reflectivity": 1,
+          "refractionRatio": 0.98,
+          "side": 2,
+          "textures": [
+            {
+              "anisotropy": 1,
+              "center": [
+                0,
+                0
+              ],
+              "channel": 0,
+              "colorSpace": "",
+              "flipY": false,
+              "format": 1023,
+              "generateMipmaps": false,
+              "image": "uuid-0",
+              "internalFormat": null,
+              "magFilter": 1003,
+              "mapping": 300,
+              "minFilter": 1003,
+              "name": "",
+              "offset": [
+                0,
+                0
+              ],
+              "premultiplyAlpha": false,
+              "repeat": [
+                1,
+                1
+              ],
+              "rotation": 0,
+              "type": 1009,
+              "unpackAlignment": 1,
+              "uuid": "uuid-1",
+              "wrap": [
+                1001,
+                1001
+              ]
+            }
+          ],
+          "type": "MeshBasicMaterial",
+          "uuid": "uuid-2",
+          "vertexColors": true
+        },
+        {
+          "blendColor": 0,
+          "color": 1318932,
+          "emissive": 0,
+          "envMapIntensity": 0,
+          "envMapRotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "metadata": {
+            "generator": "Material.toJSON",
+            "type": "Material",
+            "version": 4.6
+          },
+          "metalness": 0,
+          "roughness": 0.45,
+          "type": "MeshStandardMaterial",
+          "uuid": "uuid-3"
+        },
+        {
+          "blendColor": 0,
+          "color": 2763306,
+          "emissive": 0,
+          "envMapIntensity": 1,
+          "envMapRotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "metadata": {
+            "generator": "Material.toJSON",
+            "type": "Material",
+            "version": 4.6
+          },
+          "metalness": 1,
+          "roughness": 0.4,
+          "type": "MeshStandardMaterial",
+          "uuid": "uuid-4"
+        },
+        {
+          "blendColor": 0,
+          "color": 1513755,
+          "emissive": 0,
+          "envMapIntensity": 1,
+          "envMapRotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "metadata": {
+            "generator": "Material.toJSON",
+            "type": "Material",
+            "version": 4.6
+          },
+          "metalness": 0,
+          "roughness": 0.8,
+          "type": "MeshStandardMaterial",
+          "uuid": "uuid-5"
+        }
+      ]
+    },
+    "studio": {
+      "meshes": [
+        {
+          "name": "obStudioHousing0",
+          "matrix": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1.15,
+            -0.47625,
+            1
+          ],
+          "matrixWorld": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1.15,
+            -0.47625,
+            1
+          ],
+          "renderOrder": 0,
+          "layers": 1,
+          "visible": true,
+          "castShadow": false,
+          "receiveShadow": false,
+          "frustumCulled": true,
+          "userData": {},
+          "material": 0,
+          "geometry": {
+            "type": "BufferGeometry",
+            "attributes": {
+              "position": {
+                "itemSize": 3,
+                "count": 364,
+                "normalized": false,
+                "usage": 35044,
+                "gpuType": 1015,
+                "arrayType": "Float32Array",
+                "byteLength": 4368,
+                "sha256": "155f635601b5ef7745ed643566a1d3b2ba4720b457cc69ad68945ec42627a0a6"
+              },
+              "normal": {
+                "itemSize": 3,
+                "count": 364,
+                "normalized": false,
+                "usage": 35044,
+                "gpuType": 1015,
+                "arrayType": "Float32Array",
+                "byteLength": 4368,
+                "sha256": "28331760c720b294c3c77a0c818d50bb0fafd99b60cee84b2d9ef02157e819c5"
+              },
+              "uv": {
+                "itemSize": 2,
+                "count": 364,
+                "normalized": false,
+                "usage": 35044,
+                "gpuType": 1015,
+                "arrayType": "Float32Array",
+                "byteLength": 2912,
+                "sha256": "ae24fdc090566438011a1816ebfb3e26c185c3c23ee63d901fe63abdfe856f29"
+              }
+            },
+            "index": {
+              "itemSize": 1,
+              "count": 564,
+              "normalized": false,
+              "usage": 35044,
+              "gpuType": 1015,
+              "arrayType": "Uint16Array",
+              "byteLength": 1128,
+              "sha256": "474f0941b628eb50e7a112c102827185cad0ccb9c1326e6cb38cbab4489a39ea"
+            },
+            "groups": [],
+            "drawRange": {
+              "count": "Infinity",
+              "start": 0
+            },
+            "morphTargetsRelative": false,
+            "morphAttributes": {}
+          }
+        },
+        {
+          "name": "obStudioDiffuser0",
+          "matrix": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            2.220446049250313e-16,
+            1,
+            0,
+            0,
+            -1,
+            2.220446049250313e-16,
+            0,
+            0,
+            1.15,
+            -0.47625,
+            1
+          ],
+          "matrixWorld": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            2.220446049250313e-16,
+            1,
+            0,
+            0,
+            -1,
+            2.220446049250313e-16,
+            0,
+            0,
+            1.15,
+            -0.47625,
+            1
+          ],
+          "renderOrder": 0,
+          "layers": 1,
+          "visible": true,
+          "castShadow": false,
+          "receiveShadow": false,
+          "frustumCulled": true,
+          "userData": {},
+          "material": 1,
+          "geometry": {
+            "type": "BoxGeometry",
+            "attributes": {
+              "position": {
+                "itemSize": 3,
+                "count": 24,
+                "normalized": false,
+                "usage": 35044,
+                "gpuType": 1015,
+                "arrayType": "Float32Array",
+                "byteLength": 288,
+                "sha256": "7c5ed3fdce46d599181ee69aa5770684feb26eb365bbd1879d570b4efb4ef453"
+              },
+              "normal": {
+                "itemSize": 3,
+                "count": 24,
+                "normalized": false,
+                "usage": 35044,
+                "gpuType": 1015,
+                "arrayType": "Float32Array",
+                "byteLength": 288,
+                "sha256": "cf38d80691f04d52b9686807b830aec77584c7ecdc0ceed56144923548dd5593"
+              },
+              "uv": {
+                "itemSize": 2,
+                "count": 24,
+                "normalized": false,
+                "usage": 35044,
+                "gpuType": 1015,
+                "arrayType": "Float32Array",
+                "byteLength": 192,
+                "sha256": "9acbda3fe508de1f96b8f061ef5888cfba15a3e6ae752467e73665e4dfe3182a"
+              },
+              "color": {
+                "itemSize": 3,
+                "count": 24,
+                "normalized": false,
+                "usage": 35044,
+                "gpuType": 1015,
+                "arrayType": "Float32Array",
+                "byteLength": 288,
+                "sha256": "2e08423c553c4b3bdbcc834963345006458f4b585460b73b6c7f97c3f27e087e"
+              }
+            },
+            "index": {
+              "itemSize": 1,
+              "count": 36,
+              "normalized": false,
+              "usage": 35044,
+              "gpuType": 1015,
+              "arrayType": "Uint16Array",
+              "byteLength": 72,
+              "sha256": "7d2c65fffb490f18b89d5d949a36ac6fe37f052789bdc3ad49759abb3ecd0898"
+            },
+            "groups": [
+              {
+                "count": 6,
+                "materialIndex": 0,
+                "start": 0
+              },
+              {
+                "count": 6,
+                "materialIndex": 1,
+                "start": 6
+              },
+              {
+                "count": 6,
+                "materialIndex": 2,
+                "start": 12
+              },
+              {
+                "count": 6,
+                "materialIndex": 3,
+                "start": 18
+              },
+              {
+                "count": 6,
+                "materialIndex": 4,
+                "start": 24
+              },
+              {
+                "count": 6,
+                "materialIndex": 5,
+                "start": 30
+              }
+            ],
+            "drawRange": {
+              "count": "Infinity",
+              "start": 0
+            },
+            "morphTargetsRelative": false,
+            "morphAttributes": {}
+          }
+        },
+        {
+          "name": "obStudioSuspension0_0",
+          "matrix": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "matrixWorld": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "renderOrder": 0,
+          "layers": 1,
+          "visible": true,
+          "castShadow": false,
+          "receiveShadow": false,
+          "frustumCulled": true,
+          "userData": {},
+          "material": 2,
+          "geometry": {
+            "type": "BufferGeometry",
+            "attributes": {
+              "position": {
+                "itemSize": 3,
+                "count": 636,
+                "normalized": false,
+                "usage": 35044,
+                "gpuType": 1015,
+                "arrayType": "Float32Array",
+                "byteLength": 7632,
+                "sha256": "11068e229e62a91f9b7a94cda5308587c209e1854295ec52dd73dc2202a8953e"
+              },
+              "normal": {
+                "itemSize": 3,
+                "count": 636,
+                "normalized": false,
+                "usage": 35044,
+                "gpuType": 1015,
+                "arrayType": "Float32Array",
+                "byteLength": 7632,
+                "sha256": "16e6f37a90fff00b7dc7fab9ea9e624717c5522a32591f94cff0deb160151feb"
+              },
+              "uv": {
+                "itemSize": 2,
+                "count": 636,
+                "normalized": false,
+                "usage": 35044,
+                "gpuType": 1015,
+                "arrayType": "Float32Array",
+                "byteLength": 5088,
+                "sha256": "d1293adf2110465c90bd958ca2b90887bda7ac009629f1ef28edeaab4e2cdc0b"
+              }
+            },
+            "index": {
+              "itemSize": 1,
+              "count": 1824,
+              "normalized": false,
+              "usage": 35044,
+              "gpuType": 1015,
+              "arrayType": "Uint16Array",
+              "byteLength": 3648,
+              "sha256": "9b816ad82a2963ea7d48994527807c5c4d0097521d70df304cad6fa5f7216d68"
+            },
+            "groups": [],
+            "drawRange": {
+              "count": "Infinity",
+              "start": 0
+            },
+            "morphTargetsRelative": false,
+            "morphAttributes": {}
+          }
+        },
+        {
+          "name": "obStudioSuspension0_1",
+          "matrix": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "matrixWorld": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "renderOrder": 0,
+          "layers": 1,
+          "visible": true,
+          "castShadow": false,
+          "receiveShadow": false,
+          "frustumCulled": true,
+          "userData": {},
+          "material": 2,
+          "geometry": {
+            "type": "BufferGeometry",
+            "attributes": {
+              "position": {
+                "itemSize": 3,
+                "count": 636,
+                "normalized": false,
+                "usage": 35044,
+                "gpuType": 1015,
+                "arrayType": "Float32Array",
+                "byteLength": 7632,
+                "sha256": "fffa29c9057c2302665c33526e06b9045cb3565a65cfd8466b38efc59d69f43a"
+              },
+              "normal": {
+                "itemSize": 3,
+                "count": 636,
+                "normalized": false,
+                "usage": 35044,
+                "gpuType": 1015,
+                "arrayType": "Float32Array",
+                "byteLength": 7632,
+                "sha256": "16e6f37a90fff00b7dc7fab9ea9e624717c5522a32591f94cff0deb160151feb"
+              },
+              "uv": {
+                "itemSize": 2,
+                "count": 636,
+                "normalized": false,
+                "usage": 35044,
+                "gpuType": 1015,
+                "arrayType": "Float32Array",
+                "byteLength": 5088,
+                "sha256": "d1293adf2110465c90bd958ca2b90887bda7ac009629f1ef28edeaab4e2cdc0b"
+              }
+            },
+            "index": {
+              "itemSize": 1,
+              "count": 1824,
+              "normalized": false,
+              "usage": 35044,
+              "gpuType": 1015,
+              "arrayType": "Uint16Array",
+              "byteLength": 3648,
+              "sha256": "9b816ad82a2963ea7d48994527807c5c4d0097521d70df304cad6fa5f7216d68"
+            },
+            "groups": [],
+            "drawRange": {
+              "count": "Infinity",
+              "start": 0
+            },
+            "morphTargetsRelative": false,
+            "morphAttributes": {}
+          }
+        },
+        {
+          "name": "obStudio0Power",
+          "matrix": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "matrixWorld": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "renderOrder": 0,
+          "layers": 1,
+          "visible": true,
+          "castShadow": false,
+          "receiveShadow": false,
+          "frustumCulled": true,
+          "userData": {},
+          "material": 3,
+          "geometry": {
+            "type": "BufferGeometry",
+            "attributes": {
+              "position": {
+                "itemSize": 3,
+                "count": 36,
+                "normalized": false,
+                "usage": 35044,
+                "gpuType": 1015,
+                "arrayType": "Float32Array",
+                "byteLength": 432,
+                "sha256": "bbd56dcb832bc16448fc7990688fb3d221fc49300f74dfd53382983094e97601"
+              },
+              "normal": {
+                "itemSize": 3,
+                "count": 36,
+                "normalized": false,
+                "usage": 35044,
+                "gpuType": 1015,
+                "arrayType": "Float32Array",
+                "byteLength": 432,
+                "sha256": "0f6bdd0d81a6689c7bd82cf9a27161ddf14ac9c43209946f839721af0790ed38"
+              },
+              "uv": {
+                "itemSize": 2,
+                "count": 36,
+                "normalized": false,
+                "usage": 35044,
+                "gpuType": 1015,
+                "arrayType": "Float32Array",
+                "byteLength": 288,
+                "sha256": "c2fb5024bf50b5bb5f16cbfb46170b5806b9461931c1e609a4093386f6c78238"
+              }
+            },
+            "index": {
+              "itemSize": 1,
+              "count": 96,
+              "normalized": false,
+              "usage": 35044,
+              "gpuType": 1015,
+              "arrayType": "Uint16Array",
+              "byteLength": 192,
+              "sha256": "38818e91404ef107a20cc0d9d68814e809c53edb503f619b20d585600651de7e"
+            },
+            "groups": [],
+            "drawRange": {
+              "count": "Infinity",
+              "start": 0
+            },
+            "morphTargetsRelative": false,
+            "morphAttributes": {}
+          }
+        },
+        {
+          "name": "obStudioHousing1",
+          "matrix": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1.15,
+            -0.15875,
+            1
+          ],
+          "matrixWorld": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1.15,
+            -0.15875,
+            1
+          ],
+          "renderOrder": 0,
+          "layers": 1,
+          "visible": true,
+          "castShadow": false,
+          "receiveShadow": false,
+          "frustumCulled": true,
+          "userData": {},
+          "material": 0,
+          "geometry": {
+            "type": "BufferGeometry",
+            "attributes": {
+              "position": {
+                "itemSize": 3,
+                "count": 364,
+                "normalized": false,
+                "usage": 35044,
+                "gpuType": 1015,
+                "arrayType": "Float32Array",
+                "byteLength": 4368,
+                "sha256": "155f635601b5ef7745ed643566a1d3b2ba4720b457cc69ad68945ec42627a0a6"
+              },
+              "normal": {
+                "itemSize": 3,
+                "count": 364,
+                "normalized": false,
+                "usage": 35044,
+                "gpuType": 1015,
+                "arrayType": "Float32Array",
+                "byteLength": 4368,
+                "sha256": "28331760c720b294c3c77a0c818d50bb0fafd99b60cee84b2d9ef02157e819c5"
+              },
+              "uv": {
+                "itemSize": 2,
+                "count": 364,
+                "normalized": false,
+                "usage": 35044,
+                "gpuType": 1015,
+                "arrayType": "Float32Array",
+                "byteLength": 2912,
+                "sha256": "ae24fdc090566438011a1816ebfb3e26c185c3c23ee63d901fe63abdfe856f29"
+              }
+            },
+            "index": {
+              "itemSize": 1,
+              "count": 564,
+              "normalized": false,
+              "usage": 35044,
+              "gpuType": 1015,
+              "arrayType": "Uint16Array",
+              "byteLength": 1128,
+              "sha256": "474f0941b628eb50e7a112c102827185cad0ccb9c1326e6cb38cbab4489a39ea"
+            },
+            "groups": [],
+            "drawRange": {
+              "count": "Infinity",
+              "start": 0
+            },
+            "morphTargetsRelative": false,
+            "morphAttributes": {}
+          }
+        },
+        {
+          "name": "obStudioDiffuser1",
+          "matrix": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            2.220446049250313e-16,
+            1,
+            0,
+            0,
+            -1,
+            2.220446049250313e-16,
+            0,
+            0,
+            1.15,
+            -0.15875,
+            1
+          ],
+          "matrixWorld": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            2.220446049250313e-16,
+            1,
+            0,
+            0,
+            -1,
+            2.220446049250313e-16,
+            0,
+            0,
+            1.15,
+            -0.15875,
+            1
+          ],
+          "renderOrder": 0,
+          "layers": 1,
+          "visible": true,
+          "castShadow": false,
+          "receiveShadow": false,
+          "frustumCulled": true,
+          "userData": {},
+          "material": 1,
+          "geometry": {
+            "type": "BoxGeometry",
+            "attributes": {
+              "position": {
+                "itemSize": 3,
+                "count": 24,
+                "normalized": false,
+                "usage": 35044,
+                "gpuType": 1015,
+                "arrayType": "Float32Array",
+                "byteLength": 288,
+                "sha256": "7c5ed3fdce46d599181ee69aa5770684feb26eb365bbd1879d570b4efb4ef453"
+              },
+              "normal": {
+                "itemSize": 3,
+                "count": 24,
+                "normalized": false,
+                "usage": 35044,
+                "gpuType": 1015,
+                "arrayType": "Float32Array",
+                "byteLength": 288,
+                "sha256": "cf38d80691f04d52b9686807b830aec77584c7ecdc0ceed56144923548dd5593"
+              },
+              "uv": {
+                "itemSize": 2,
+                "count": 24,
+                "normalized": false,
+                "usage": 35044,
+                "gpuType": 1015,
+                "arrayType": "Float32Array",
+                "byteLength": 192,
+                "sha256": "9acbda3fe508de1f96b8f061ef5888cfba15a3e6ae752467e73665e4dfe3182a"
+              },
+              "color": {
+                "itemSize": 3,
+                "count": 24,
+                "normalized": false,
+                "usage": 35044,
+                "gpuType": 1015,
+                "arrayType": "Float32Array",
+                "byteLength": 288,
+                "sha256": "2e08423c553c4b3bdbcc834963345006458f4b585460b73b6c7f97c3f27e087e"
+              }
+            },
+            "index": {
+              "itemSize": 1,
+              "count": 36,
+              "normalized": false,
+              "usage": 35044,
+              "gpuType": 1015,
+              "arrayType": "Uint16Array",
+              "byteLength": 72,
+              "sha256": "7d2c65fffb490f18b89d5d949a36ac6fe37f052789bdc3ad49759abb3ecd0898"
+            },
+            "groups": [
+              {
+                "count": 6,
+                "materialIndex": 0,
+                "start": 0
+              },
+              {
+                "count": 6,
+                "materialIndex": 1,
+                "start": 6
+              },
+              {
+                "count": 6,
+                "materialIndex": 2,
+                "start": 12
+              },
+              {
+                "count": 6,
+                "materialIndex": 3,
+                "start": 18
+              },
+              {
+                "count": 6,
+                "materialIndex": 4,
+                "start": 24
+              },
+              {
+                "count": 6,
+                "materialIndex": 5,
+                "start": 30
+              }
+            ],
+            "drawRange": {
+              "count": "Infinity",
+              "start": 0
+            },
+            "morphTargetsRelative": false,
+            "morphAttributes": {}
+          }
+        },
+        {
+          "name": "obStudioSuspension1_0",
+          "matrix": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "matrixWorld": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "renderOrder": 0,
+          "layers": 1,
+          "visible": true,
+          "castShadow": false,
+          "receiveShadow": false,
+          "frustumCulled": true,
+          "userData": {},
+          "material": 2,
+          "geometry": {
+            "type": "BufferGeometry",
+            "attributes": {
+              "position": {
+                "itemSize": 3,
+                "count": 636,
+                "normalized": false,
+                "usage": 35044,
+                "gpuType": 1015,
+                "arrayType": "Float32Array",
+                "byteLength": 7632,
+                "sha256": "feaddf6de8da1024615a9540d871c04786282e25f8a423da98efabeb95b5ccc2"
+              },
+              "normal": {
+                "itemSize": 3,
+                "count": 636,
+                "normalized": false,
+                "usage": 35044,
+                "gpuType": 1015,
+                "arrayType": "Float32Array",
+                "byteLength": 7632,
+                "sha256": "16e6f37a90fff00b7dc7fab9ea9e624717c5522a32591f94cff0deb160151feb"
+              },
+              "uv": {
+                "itemSize": 2,
+                "count": 636,
+                "normalized": false,
+                "usage": 35044,
+                "gpuType": 1015,
+                "arrayType": "Float32Array",
+                "byteLength": 5088,
+                "sha256": "d1293adf2110465c90bd958ca2b90887bda7ac009629f1ef28edeaab4e2cdc0b"
+              }
+            },
+            "index": {
+              "itemSize": 1,
+              "count": 1824,
+              "normalized": false,
+              "usage": 35044,
+              "gpuType": 1015,
+              "arrayType": "Uint16Array",
+              "byteLength": 3648,
+              "sha256": "9b816ad82a2963ea7d48994527807c5c4d0097521d70df304cad6fa5f7216d68"
+            },
+            "groups": [],
+            "drawRange": {
+              "count": "Infinity",
+              "start": 0
+            },
+            "morphTargetsRelative": false,
+            "morphAttributes": {}
+          }
+        },
+        {
+          "name": "obStudioSuspension1_1",
+          "matrix": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "matrixWorld": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "renderOrder": 0,
+          "layers": 1,
+          "visible": true,
+          "castShadow": false,
+          "receiveShadow": false,
+          "frustumCulled": true,
+          "userData": {},
+          "material": 2,
+          "geometry": {
+            "type": "BufferGeometry",
+            "attributes": {
+              "position": {
+                "itemSize": 3,
+                "count": 636,
+                "normalized": false,
+                "usage": 35044,
+                "gpuType": 1015,
+                "arrayType": "Float32Array",
+                "byteLength": 7632,
+                "sha256": "36fa582a6c10163d14a64f044c866b1e1b031bb8e2fd7ef0c83f754c4b22c15b"
+              },
+              "normal": {
+                "itemSize": 3,
+                "count": 636,
+                "normalized": false,
+                "usage": 35044,
+                "gpuType": 1015,
+                "arrayType": "Float32Array",
+                "byteLength": 7632,
+                "sha256": "16e6f37a90fff00b7dc7fab9ea9e624717c5522a32591f94cff0deb160151feb"
+              },
+              "uv": {
+                "itemSize": 2,
+                "count": 636,
+                "normalized": false,
+                "usage": 35044,
+                "gpuType": 1015,
+                "arrayType": "Float32Array",
+                "byteLength": 5088,
+                "sha256": "d1293adf2110465c90bd958ca2b90887bda7ac009629f1ef28edeaab4e2cdc0b"
+              }
+            },
+            "index": {
+              "itemSize": 1,
+              "count": 1824,
+              "normalized": false,
+              "usage": 35044,
+              "gpuType": 1015,
+              "arrayType": "Uint16Array",
+              "byteLength": 3648,
+              "sha256": "9b816ad82a2963ea7d48994527807c5c4d0097521d70df304cad6fa5f7216d68"
+            },
+            "groups": [],
+            "drawRange": {
+              "count": "Infinity",
+              "start": 0
+            },
+            "morphTargetsRelative": false,
+            "morphAttributes": {}
+          }
+        },
+        {
+          "name": "obStudio1Power",
+          "matrix": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "matrixWorld": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "renderOrder": 0,
+          "layers": 1,
+          "visible": true,
+          "castShadow": false,
+          "receiveShadow": false,
+          "frustumCulled": true,
+          "userData": {},
+          "material": 3,
+          "geometry": {
+            "type": "BufferGeometry",
+            "attributes": {
+              "position": {
+                "itemSize": 3,
+                "count": 36,
+                "normalized": false,
+                "usage": 35044,
+                "gpuType": 1015,
+                "arrayType": "Float32Array",
+                "byteLength": 432,
+                "sha256": "caca77e15e01eda23984a892f59b7919ca0895fc6caeba8da8691a9c6a2c36d3"
+              },
+              "normal": {
+                "itemSize": 3,
+                "count": 36,
+                "normalized": false,
+                "usage": 35044,
+                "gpuType": 1015,
+                "arrayType": "Float32Array",
+                "byteLength": 432,
+                "sha256": "0f6bdd0d81a6689c7bd82cf9a27161ddf14ac9c43209946f839721af0790ed38"
+              },
+              "uv": {
+                "itemSize": 2,
+                "count": 36,
+                "normalized": false,
+                "usage": 35044,
+                "gpuType": 1015,
+                "arrayType": "Float32Array",
+                "byteLength": 288,
+                "sha256": "c2fb5024bf50b5bb5f16cbfb46170b5806b9461931c1e609a4093386f6c78238"
+              }
+            },
+            "index": {
+              "itemSize": 1,
+              "count": 96,
+              "normalized": false,
+              "usage": 35044,
+              "gpuType": 1015,
+              "arrayType": "Uint16Array",
+              "byteLength": 192,
+              "sha256": "38818e91404ef107a20cc0d9d68814e809c53edb503f619b20d585600651de7e"
+            },
+            "groups": [],
+            "drawRange": {
+              "count": "Infinity",
+              "start": 0
+            },
+            "morphTargetsRelative": false,
+            "morphAttributes": {}
+          }
+        },
+        {
+          "name": "obStudioHousing2",
+          "matrix": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1.15,
+            0.15875,
+            1
+          ],
+          "matrixWorld": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1.15,
+            0.15875,
+            1
+          ],
+          "renderOrder": 0,
+          "layers": 1,
+          "visible": true,
+          "castShadow": false,
+          "receiveShadow": false,
+          "frustumCulled": true,
+          "userData": {},
+          "material": 0,
+          "geometry": {
+            "type": "BufferGeometry",
+            "attributes": {
+              "position": {
+                "itemSize": 3,
+                "count": 364,
+                "normalized": false,
+                "usage": 35044,
+                "gpuType": 1015,
+                "arrayType": "Float32Array",
+                "byteLength": 4368,
+                "sha256": "155f635601b5ef7745ed643566a1d3b2ba4720b457cc69ad68945ec42627a0a6"
+              },
+              "normal": {
+                "itemSize": 3,
+                "count": 364,
+                "normalized": false,
+                "usage": 35044,
+                "gpuType": 1015,
+                "arrayType": "Float32Array",
+                "byteLength": 4368,
+                "sha256": "28331760c720b294c3c77a0c818d50bb0fafd99b60cee84b2d9ef02157e819c5"
+              },
+              "uv": {
+                "itemSize": 2,
+                "count": 364,
+                "normalized": false,
+                "usage": 35044,
+                "gpuType": 1015,
+                "arrayType": "Float32Array",
+                "byteLength": 2912,
+                "sha256": "ae24fdc090566438011a1816ebfb3e26c185c3c23ee63d901fe63abdfe856f29"
+              }
+            },
+            "index": {
+              "itemSize": 1,
+              "count": 564,
+              "normalized": false,
+              "usage": 35044,
+              "gpuType": 1015,
+              "arrayType": "Uint16Array",
+              "byteLength": 1128,
+              "sha256": "474f0941b628eb50e7a112c102827185cad0ccb9c1326e6cb38cbab4489a39ea"
+            },
+            "groups": [],
+            "drawRange": {
+              "count": "Infinity",
+              "start": 0
+            },
+            "morphTargetsRelative": false,
+            "morphAttributes": {}
+          }
+        },
+        {
+          "name": "obStudioDiffuser2",
+          "matrix": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            2.220446049250313e-16,
+            1,
+            0,
+            0,
+            -1,
+            2.220446049250313e-16,
+            0,
+            0,
+            1.15,
+            0.15875,
+            1
+          ],
+          "matrixWorld": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            2.220446049250313e-16,
+            1,
+            0,
+            0,
+            -1,
+            2.220446049250313e-16,
+            0,
+            0,
+            1.15,
+            0.15875,
+            1
+          ],
+          "renderOrder": 0,
+          "layers": 1,
+          "visible": true,
+          "castShadow": false,
+          "receiveShadow": false,
+          "frustumCulled": true,
+          "userData": {},
+          "material": 1,
+          "geometry": {
+            "type": "BoxGeometry",
+            "attributes": {
+              "position": {
+                "itemSize": 3,
+                "count": 24,
+                "normalized": false,
+                "usage": 35044,
+                "gpuType": 1015,
+                "arrayType": "Float32Array",
+                "byteLength": 288,
+                "sha256": "7c5ed3fdce46d599181ee69aa5770684feb26eb365bbd1879d570b4efb4ef453"
+              },
+              "normal": {
+                "itemSize": 3,
+                "count": 24,
+                "normalized": false,
+                "usage": 35044,
+                "gpuType": 1015,
+                "arrayType": "Float32Array",
+                "byteLength": 288,
+                "sha256": "cf38d80691f04d52b9686807b830aec77584c7ecdc0ceed56144923548dd5593"
+              },
+              "uv": {
+                "itemSize": 2,
+                "count": 24,
+                "normalized": false,
+                "usage": 35044,
+                "gpuType": 1015,
+                "arrayType": "Float32Array",
+                "byteLength": 192,
+                "sha256": "9acbda3fe508de1f96b8f061ef5888cfba15a3e6ae752467e73665e4dfe3182a"
+              },
+              "color": {
+                "itemSize": 3,
+                "count": 24,
+                "normalized": false,
+                "usage": 35044,
+                "gpuType": 1015,
+                "arrayType": "Float32Array",
+                "byteLength": 288,
+                "sha256": "2e08423c553c4b3bdbcc834963345006458f4b585460b73b6c7f97c3f27e087e"
+              }
+            },
+            "index": {
+              "itemSize": 1,
+              "count": 36,
+              "normalized": false,
+              "usage": 35044,
+              "gpuType": 1015,
+              "arrayType": "Uint16Array",
+              "byteLength": 72,
+              "sha256": "7d2c65fffb490f18b89d5d949a36ac6fe37f052789bdc3ad49759abb3ecd0898"
+            },
+            "groups": [
+              {
+                "count": 6,
+                "materialIndex": 0,
+                "start": 0
+              },
+              {
+                "count": 6,
+                "materialIndex": 1,
+                "start": 6
+              },
+              {
+                "count": 6,
+                "materialIndex": 2,
+                "start": 12
+              },
+              {
+                "count": 6,
+                "materialIndex": 3,
+                "start": 18
+              },
+              {
+                "count": 6,
+                "materialIndex": 4,
+                "start": 24
+              },
+              {
+                "count": 6,
+                "materialIndex": 5,
+                "start": 30
+              }
+            ],
+            "drawRange": {
+              "count": "Infinity",
+              "start": 0
+            },
+            "morphTargetsRelative": false,
+            "morphAttributes": {}
+          }
+        },
+        {
+          "name": "obStudioSuspension2_0",
+          "matrix": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "matrixWorld": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "renderOrder": 0,
+          "layers": 1,
+          "visible": true,
+          "castShadow": false,
+          "receiveShadow": false,
+          "frustumCulled": true,
+          "userData": {},
+          "material": 2,
+          "geometry": {
+            "type": "BufferGeometry",
+            "attributes": {
+              "position": {
+                "itemSize": 3,
+                "count": 636,
+                "normalized": false,
+                "usage": 35044,
+                "gpuType": 1015,
+                "arrayType": "Float32Array",
+                "byteLength": 7632,
+                "sha256": "51a47a168020ac3af5d4c311f6c9b90b98768586748039c4a66593fdc1f81b29"
+              },
+              "normal": {
+                "itemSize": 3,
+                "count": 636,
+                "normalized": false,
+                "usage": 35044,
+                "gpuType": 1015,
+                "arrayType": "Float32Array",
+                "byteLength": 7632,
+                "sha256": "16e6f37a90fff00b7dc7fab9ea9e624717c5522a32591f94cff0deb160151feb"
+              },
+              "uv": {
+                "itemSize": 2,
+                "count": 636,
+                "normalized": false,
+                "usage": 35044,
+                "gpuType": 1015,
+                "arrayType": "Float32Array",
+                "byteLength": 5088,
+                "sha256": "d1293adf2110465c90bd958ca2b90887bda7ac009629f1ef28edeaab4e2cdc0b"
+              }
+            },
+            "index": {
+              "itemSize": 1,
+              "count": 1824,
+              "normalized": false,
+              "usage": 35044,
+              "gpuType": 1015,
+              "arrayType": "Uint16Array",
+              "byteLength": 3648,
+              "sha256": "9b816ad82a2963ea7d48994527807c5c4d0097521d70df304cad6fa5f7216d68"
+            },
+            "groups": [],
+            "drawRange": {
+              "count": "Infinity",
+              "start": 0
+            },
+            "morphTargetsRelative": false,
+            "morphAttributes": {}
+          }
+        },
+        {
+          "name": "obStudioSuspension2_1",
+          "matrix": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "matrixWorld": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "renderOrder": 0,
+          "layers": 1,
+          "visible": true,
+          "castShadow": false,
+          "receiveShadow": false,
+          "frustumCulled": true,
+          "userData": {},
+          "material": 2,
+          "geometry": {
+            "type": "BufferGeometry",
+            "attributes": {
+              "position": {
+                "itemSize": 3,
+                "count": 636,
+                "normalized": false,
+                "usage": 35044,
+                "gpuType": 1015,
+                "arrayType": "Float32Array",
+                "byteLength": 7632,
+                "sha256": "fa70ccb961dcdcd4c9e68c7f706d5b1a40311270b5f267585c47781dc7f24e67"
+              },
+              "normal": {
+                "itemSize": 3,
+                "count": 636,
+                "normalized": false,
+                "usage": 35044,
+                "gpuType": 1015,
+                "arrayType": "Float32Array",
+                "byteLength": 7632,
+                "sha256": "16e6f37a90fff00b7dc7fab9ea9e624717c5522a32591f94cff0deb160151feb"
+              },
+              "uv": {
+                "itemSize": 2,
+                "count": 636,
+                "normalized": false,
+                "usage": 35044,
+                "gpuType": 1015,
+                "arrayType": "Float32Array",
+                "byteLength": 5088,
+                "sha256": "d1293adf2110465c90bd958ca2b90887bda7ac009629f1ef28edeaab4e2cdc0b"
+              }
+            },
+            "index": {
+              "itemSize": 1,
+              "count": 1824,
+              "normalized": false,
+              "usage": 35044,
+              "gpuType": 1015,
+              "arrayType": "Uint16Array",
+              "byteLength": 3648,
+              "sha256": "9b816ad82a2963ea7d48994527807c5c4d0097521d70df304cad6fa5f7216d68"
+            },
+            "groups": [],
+            "drawRange": {
+              "count": "Infinity",
+              "start": 0
+            },
+            "morphTargetsRelative": false,
+            "morphAttributes": {}
+          }
+        },
+        {
+          "name": "obStudio2Power",
+          "matrix": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "matrixWorld": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "renderOrder": 0,
+          "layers": 1,
+          "visible": true,
+          "castShadow": false,
+          "receiveShadow": false,
+          "frustumCulled": true,
+          "userData": {},
+          "material": 3,
+          "geometry": {
+            "type": "BufferGeometry",
+            "attributes": {
+              "position": {
+                "itemSize": 3,
+                "count": 36,
+                "normalized": false,
+                "usage": 35044,
+                "gpuType": 1015,
+                "arrayType": "Float32Array",
+                "byteLength": 432,
+                "sha256": "b37837875253c93040c30d40fb08f41441acdcc1de44901f79d658dc6f05d51a"
+              },
+              "normal": {
+                "itemSize": 3,
+                "count": 36,
+                "normalized": false,
+                "usage": 35044,
+                "gpuType": 1015,
+                "arrayType": "Float32Array",
+                "byteLength": 432,
+                "sha256": "0f6bdd0d81a6689c7bd82cf9a27161ddf14ac9c43209946f839721af0790ed38"
+              },
+              "uv": {
+                "itemSize": 2,
+                "count": 36,
+                "normalized": false,
+                "usage": 35044,
+                "gpuType": 1015,
+                "arrayType": "Float32Array",
+                "byteLength": 288,
+                "sha256": "c2fb5024bf50b5bb5f16cbfb46170b5806b9461931c1e609a4093386f6c78238"
+              }
+            },
+            "index": {
+              "itemSize": 1,
+              "count": 96,
+              "normalized": false,
+              "usage": 35044,
+              "gpuType": 1015,
+              "arrayType": "Uint16Array",
+              "byteLength": 192,
+              "sha256": "38818e91404ef107a20cc0d9d68814e809c53edb503f619b20d585600651de7e"
+            },
+            "groups": [],
+            "drawRange": {
+              "count": "Infinity",
+              "start": 0
+            },
+            "morphTargetsRelative": false,
+            "morphAttributes": {}
+          }
+        },
+        {
+          "name": "obStudioHousing3",
+          "matrix": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1.15,
+            0.47625,
+            1
+          ],
+          "matrixWorld": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1.15,
+            0.47625,
+            1
+          ],
+          "renderOrder": 0,
+          "layers": 1,
+          "visible": true,
+          "castShadow": false,
+          "receiveShadow": false,
+          "frustumCulled": true,
+          "userData": {},
+          "material": 0,
+          "geometry": {
+            "type": "BufferGeometry",
+            "attributes": {
+              "position": {
+                "itemSize": 3,
+                "count": 364,
+                "normalized": false,
+                "usage": 35044,
+                "gpuType": 1015,
+                "arrayType": "Float32Array",
+                "byteLength": 4368,
+                "sha256": "155f635601b5ef7745ed643566a1d3b2ba4720b457cc69ad68945ec42627a0a6"
+              },
+              "normal": {
+                "itemSize": 3,
+                "count": 364,
+                "normalized": false,
+                "usage": 35044,
+                "gpuType": 1015,
+                "arrayType": "Float32Array",
+                "byteLength": 4368,
+                "sha256": "28331760c720b294c3c77a0c818d50bb0fafd99b60cee84b2d9ef02157e819c5"
+              },
+              "uv": {
+                "itemSize": 2,
+                "count": 364,
+                "normalized": false,
+                "usage": 35044,
+                "gpuType": 1015,
+                "arrayType": "Float32Array",
+                "byteLength": 2912,
+                "sha256": "ae24fdc090566438011a1816ebfb3e26c185c3c23ee63d901fe63abdfe856f29"
+              }
+            },
+            "index": {
+              "itemSize": 1,
+              "count": 564,
+              "normalized": false,
+              "usage": 35044,
+              "gpuType": 1015,
+              "arrayType": "Uint16Array",
+              "byteLength": 1128,
+              "sha256": "474f0941b628eb50e7a112c102827185cad0ccb9c1326e6cb38cbab4489a39ea"
+            },
+            "groups": [],
+            "drawRange": {
+              "count": "Infinity",
+              "start": 0
+            },
+            "morphTargetsRelative": false,
+            "morphAttributes": {}
+          }
+        },
+        {
+          "name": "obStudioDiffuser3",
+          "matrix": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            2.220446049250313e-16,
+            1,
+            0,
+            0,
+            -1,
+            2.220446049250313e-16,
+            0,
+            0,
+            1.15,
+            0.47625,
+            1
+          ],
+          "matrixWorld": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            2.220446049250313e-16,
+            1,
+            0,
+            0,
+            -1,
+            2.220446049250313e-16,
+            0,
+            0,
+            1.15,
+            0.47625,
+            1
+          ],
+          "renderOrder": 0,
+          "layers": 1,
+          "visible": true,
+          "castShadow": false,
+          "receiveShadow": false,
+          "frustumCulled": true,
+          "userData": {},
+          "material": 1,
+          "geometry": {
+            "type": "BoxGeometry",
+            "attributes": {
+              "position": {
+                "itemSize": 3,
+                "count": 24,
+                "normalized": false,
+                "usage": 35044,
+                "gpuType": 1015,
+                "arrayType": "Float32Array",
+                "byteLength": 288,
+                "sha256": "7c5ed3fdce46d599181ee69aa5770684feb26eb365bbd1879d570b4efb4ef453"
+              },
+              "normal": {
+                "itemSize": 3,
+                "count": 24,
+                "normalized": false,
+                "usage": 35044,
+                "gpuType": 1015,
+                "arrayType": "Float32Array",
+                "byteLength": 288,
+                "sha256": "cf38d80691f04d52b9686807b830aec77584c7ecdc0ceed56144923548dd5593"
+              },
+              "uv": {
+                "itemSize": 2,
+                "count": 24,
+                "normalized": false,
+                "usage": 35044,
+                "gpuType": 1015,
+                "arrayType": "Float32Array",
+                "byteLength": 192,
+                "sha256": "9acbda3fe508de1f96b8f061ef5888cfba15a3e6ae752467e73665e4dfe3182a"
+              },
+              "color": {
+                "itemSize": 3,
+                "count": 24,
+                "normalized": false,
+                "usage": 35044,
+                "gpuType": 1015,
+                "arrayType": "Float32Array",
+                "byteLength": 288,
+                "sha256": "2e08423c553c4b3bdbcc834963345006458f4b585460b73b6c7f97c3f27e087e"
+              }
+            },
+            "index": {
+              "itemSize": 1,
+              "count": 36,
+              "normalized": false,
+              "usage": 35044,
+              "gpuType": 1015,
+              "arrayType": "Uint16Array",
+              "byteLength": 72,
+              "sha256": "7d2c65fffb490f18b89d5d949a36ac6fe37f052789bdc3ad49759abb3ecd0898"
+            },
+            "groups": [
+              {
+                "count": 6,
+                "materialIndex": 0,
+                "start": 0
+              },
+              {
+                "count": 6,
+                "materialIndex": 1,
+                "start": 6
+              },
+              {
+                "count": 6,
+                "materialIndex": 2,
+                "start": 12
+              },
+              {
+                "count": 6,
+                "materialIndex": 3,
+                "start": 18
+              },
+              {
+                "count": 6,
+                "materialIndex": 4,
+                "start": 24
+              },
+              {
+                "count": 6,
+                "materialIndex": 5,
+                "start": 30
+              }
+            ],
+            "drawRange": {
+              "count": "Infinity",
+              "start": 0
+            },
+            "morphTargetsRelative": false,
+            "morphAttributes": {}
+          }
+        },
+        {
+          "name": "obStudioSuspension3_0",
+          "matrix": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "matrixWorld": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "renderOrder": 0,
+          "layers": 1,
+          "visible": true,
+          "castShadow": false,
+          "receiveShadow": false,
+          "frustumCulled": true,
+          "userData": {},
+          "material": 2,
+          "geometry": {
+            "type": "BufferGeometry",
+            "attributes": {
+              "position": {
+                "itemSize": 3,
+                "count": 636,
+                "normalized": false,
+                "usage": 35044,
+                "gpuType": 1015,
+                "arrayType": "Float32Array",
+                "byteLength": 7632,
+                "sha256": "4703f907ef1b2a35343108195552729ef794491c22078ad3c26b850ba878f7a8"
+              },
+              "normal": {
+                "itemSize": 3,
+                "count": 636,
+                "normalized": false,
+                "usage": 35044,
+                "gpuType": 1015,
+                "arrayType": "Float32Array",
+                "byteLength": 7632,
+                "sha256": "16e6f37a90fff00b7dc7fab9ea9e624717c5522a32591f94cff0deb160151feb"
+              },
+              "uv": {
+                "itemSize": 2,
+                "count": 636,
+                "normalized": false,
+                "usage": 35044,
+                "gpuType": 1015,
+                "arrayType": "Float32Array",
+                "byteLength": 5088,
+                "sha256": "d1293adf2110465c90bd958ca2b90887bda7ac009629f1ef28edeaab4e2cdc0b"
+              }
+            },
+            "index": {
+              "itemSize": 1,
+              "count": 1824,
+              "normalized": false,
+              "usage": 35044,
+              "gpuType": 1015,
+              "arrayType": "Uint16Array",
+              "byteLength": 3648,
+              "sha256": "9b816ad82a2963ea7d48994527807c5c4d0097521d70df304cad6fa5f7216d68"
+            },
+            "groups": [],
+            "drawRange": {
+              "count": "Infinity",
+              "start": 0
+            },
+            "morphTargetsRelative": false,
+            "morphAttributes": {}
+          }
+        },
+        {
+          "name": "obStudioSuspension3_1",
+          "matrix": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "matrixWorld": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "renderOrder": 0,
+          "layers": 1,
+          "visible": true,
+          "castShadow": false,
+          "receiveShadow": false,
+          "frustumCulled": true,
+          "userData": {},
+          "material": 2,
+          "geometry": {
+            "type": "BufferGeometry",
+            "attributes": {
+              "position": {
+                "itemSize": 3,
+                "count": 636,
+                "normalized": false,
+                "usage": 35044,
+                "gpuType": 1015,
+                "arrayType": "Float32Array",
+                "byteLength": 7632,
+                "sha256": "ef3093c5f86cf64c223e543f08675d021578406536d1564fe0022915fb1efd2c"
+              },
+              "normal": {
+                "itemSize": 3,
+                "count": 636,
+                "normalized": false,
+                "usage": 35044,
+                "gpuType": 1015,
+                "arrayType": "Float32Array",
+                "byteLength": 7632,
+                "sha256": "16e6f37a90fff00b7dc7fab9ea9e624717c5522a32591f94cff0deb160151feb"
+              },
+              "uv": {
+                "itemSize": 2,
+                "count": 636,
+                "normalized": false,
+                "usage": 35044,
+                "gpuType": 1015,
+                "arrayType": "Float32Array",
+                "byteLength": 5088,
+                "sha256": "d1293adf2110465c90bd958ca2b90887bda7ac009629f1ef28edeaab4e2cdc0b"
+              }
+            },
+            "index": {
+              "itemSize": 1,
+              "count": 1824,
+              "normalized": false,
+              "usage": 35044,
+              "gpuType": 1015,
+              "arrayType": "Uint16Array",
+              "byteLength": 3648,
+              "sha256": "9b816ad82a2963ea7d48994527807c5c4d0097521d70df304cad6fa5f7216d68"
+            },
+            "groups": [],
+            "drawRange": {
+              "count": "Infinity",
+              "start": 0
+            },
+            "morphTargetsRelative": false,
+            "morphAttributes": {}
+          }
+        },
+        {
+          "name": "obStudio3Power",
+          "matrix": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "matrixWorld": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "renderOrder": 0,
+          "layers": 1,
+          "visible": true,
+          "castShadow": false,
+          "receiveShadow": false,
+          "frustumCulled": true,
+          "userData": {},
+          "material": 3,
+          "geometry": {
+            "type": "BufferGeometry",
+            "attributes": {
+              "position": {
+                "itemSize": 3,
+                "count": 36,
+                "normalized": false,
+                "usage": 35044,
+                "gpuType": 1015,
+                "arrayType": "Float32Array",
+                "byteLength": 432,
+                "sha256": "859ff059d9517b7083a1ac18ebda11c11db51ba01d2a45fa6e9b352d7d6df822"
+              },
+              "normal": {
+                "itemSize": 3,
+                "count": 36,
+                "normalized": false,
+                "usage": 35044,
+                "gpuType": 1015,
+                "arrayType": "Float32Array",
+                "byteLength": 432,
+                "sha256": "0f6bdd0d81a6689c7bd82cf9a27161ddf14ac9c43209946f839721af0790ed38"
+              },
+              "uv": {
+                "itemSize": 2,
+                "count": 36,
+                "normalized": false,
+                "usage": 35044,
+                "gpuType": 1015,
+                "arrayType": "Float32Array",
+                "byteLength": 288,
+                "sha256": "c2fb5024bf50b5bb5f16cbfb46170b5806b9461931c1e609a4093386f6c78238"
+              }
+            },
+            "index": {
+              "itemSize": 1,
+              "count": 96,
+              "normalized": false,
+              "usage": 35044,
+              "gpuType": 1015,
+              "arrayType": "Uint16Array",
+              "byteLength": 192,
+              "sha256": "38818e91404ef107a20cc0d9d68814e809c53edb503f619b20d585600651de7e"
+            },
+            "groups": [],
+            "drawRange": {
+              "count": "Infinity",
+              "start": 0
+            },
+            "morphTargetsRelative": false,
+            "morphAttributes": {}
+          }
+        }
+      ],
+      "materials": [
+        {
+          "blendColor": 0,
+          "color": 1315866,
+          "emissive": 0,
+          "envMapIntensity": 1,
+          "envMapRotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "metadata": {
+            "generator": "Material.toJSON",
+            "type": "Material",
+            "version": 4.6
+          },
+          "metalness": 0,
+          "roughness": 0.55,
+          "type": "MeshStandardMaterial",
+          "uuid": "uuid-0"
+        },
+        {
+          "blendColor": 0,
+          "color": 16777215,
+          "envMapRotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "metadata": {
+            "generator": "Material.toJSON",
+            "type": "Material",
+            "version": 4.6
+          },
+          "reflectivity": 1,
+          "refractionRatio": 0.98,
+          "side": 2,
+          "type": "MeshBasicMaterial",
+          "uuid": "uuid-1",
+          "vertexColors": true
+        },
+        {
+          "blendColor": 0,
+          "color": 7501691,
+          "emissive": 0,
+          "envMapIntensity": 1,
+          "envMapRotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "metadata": {
+            "generator": "Material.toJSON",
+            "type": "Material",
+            "version": 4.6
+          },
+          "metalness": 1,
+          "roughness": 0.4,
+          "type": "MeshStandardMaterial",
+          "uuid": "uuid-2"
+        },
+        {
+          "blendColor": 0,
+          "color": 1513755,
+          "emissive": 0,
+          "envMapIntensity": 1,
+          "envMapRotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ],
+          "metadata": {
+            "generator": "Material.toJSON",
+            "type": "Material",
+            "version": 4.6
+          },
+          "metalness": 0,
+          "roughness": 0.8,
+          "type": "MeshStandardMaterial",
+          "uuid": "uuid-3"
+        }
+      ]
+    }
+  }
+}

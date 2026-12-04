@@ -1,0 +1,325 @@
+/* Copyright (c) Meta Platforms, Inc. and affiliates. */
+
+/* ui/scorebar.css — the table screen's score bar and the prompt band under it
+   (scorebar.js links this sheet at its CSS_V and builds both only once the
+   sheet applies, so neither is ever drawn unstyled). Sizes are px at step 1:
+   the design is drawn at the 4/3 step and divided by 4/3 here, and the scale
+   steps' zoom (#hud2-bar and #hud2-band are roots in hud.js's ob-hud2-scale
+   rule) carries them to 4/3 and 2. Colours, radii, line heights, motion and
+   stacking are --ob-* tokens. The type is the kit's roles: the names and the
+   band's label .ob-title, the band's hint .ob-body, the status and the
+   discipline .ob-caps (with its CJK arm); in the foul call the foul and its
+   kind the banner's own (#banner's .ob-banner), who played the shot .ob-body,
+   the ball in hand .ob-title and its seat .ob-body; nothing here restates a
+   role's size or weight. The balls are game content: their paint comes per
+   ball as --ball / --base from ballset.js, and their numerals are part of
+   that paint, sized to the 9 px disc, so they take no type role. */
+
+#hud2-bar {
+  position: fixed;
+  top: 30px;
+  left: 0;
+  right: 0;
+  margin-inline: auto;
+  z-index: var(--ob-z-hud);
+  box-sizing: border-box;
+  width: 762px;
+  min-height: 72px;
+  display: flex;
+  align-items: stretch;
+  padding: 5px;
+  border: 1px solid var(--ob-line-1);
+  border-radius: var(--ob-r-l);
+  background: var(--ob-glass-solid);
+  box-shadow: var(--ob-el-1);
+  font-family: var(--ob-font);
+  color: var(--ob-text-0);
+  pointer-events: none; /* passive chrome: every press reaches the table */
+  user-select: none;
+}
+/* no plates: the bar shrinks to the discipline and its balls */
+#hud2-bar.solo { width: fit-content; }
+/* scorebar.js's fit: where the bar would meet the toolbar or the side panel,
+   and where the band's line would meet those or the banner */
+#hud2-bar.off, #hud2-band.off { visibility: hidden; }
+/* the open hall hides the table screen's chrome in the frame it opens, and
+   the live replay player hides it in its own sheet (playback.css); neither
+   list names the bar or the band, so they hide themselves under both */
+body.ob-shell-open :is(#hud2-bar, #hud2-band) { opacity: 0; visibility: hidden; }
+html.ob-pb-live :is(#hud2-bar, #hud2-band) { visibility: hidden; }
+
+/* ---- the plates: a player each; the seat to shoot is lit ----------------- */
+#hud2-bar .hud2-plate {
+  flex: 0 1 274px;
+  min-width: 0;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 5px;
+  padding: 0 17px;
+  border: 1px solid transparent;
+  border-radius: var(--ob-r-m);
+}
+#hud2-bar .hud2-plate[data-seat="2"] { align-items: flex-end; }
+#hud2-bar .hud2-plate.on { background: var(--ob-accent-dim); border-color: var(--ob-accent-line); }
+#hud2-bar.solo .hud2-plate { display: none; }
+/* the name is the kit's .ob-title; the unlit seat's reads one ink step down */
+#hud2-bar .hud2-name {
+  display: block;
+  white-space: nowrap;
+  color: var(--ob-text-1);
+}
+#hud2-bar .hud2-plate.on .hud2-name { color: var(--ob-text-0); }
+/* both plates carry the status words and only the lit plate shows its row, so
+   the two names sit on one line in every script; the min-height holds the row
+   should it be empty */
+#hud2-bar .hud2-turn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  visibility: hidden;
+  min-height: calc(var(--ob-fs--1) * var(--ob-lh-tight));
+}
+#hud2-bar .hud2-plate.on .hud2-turn { visibility: inherit; }
+#hud2-bar .hud2-dot {
+  flex: none;
+  width: 6.75px;
+  height: 6.75px;
+  border-radius: var(--ob-r-full);
+  background: var(--ob-accent);
+}
+#hud2-bar .hud2-status {
+  display: block;
+  white-space: nowrap;
+  line-height: var(--ob-lh-tight);
+  color: var(--ob-accent-text);
+}
+
+/* ---- the slot: the discipline, and for 9-ball and 10-ball the balls ------ */
+#hud2-bar .hud2-slot {
+  flex: 1 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 11px;
+  padding: 0 4px;
+}
+#hud2-bar .hud2-game {
+  display: block;
+  white-space: nowrap;
+  line-height: var(--ob-lh-tight);
+  color: var(--ob-text-1);
+}
+#hud2-bar .hud2-balls { display: flex; gap: 3px; }
+#hud2-bar .hud2-balls:empty { display: none; }
+#hud2-bar .hud2-ball {
+  position: relative;
+  flex: none;
+  width: 18px;
+  height: 18px;
+  border-radius: var(--ob-r-full);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--ball, var(--ob-text-2));
+}
+#hud2-bar .hud2-ball.stripe {
+  background: linear-gradient(var(--base, var(--ob-text-0)) 25%,
+    var(--ball, var(--ob-text-2)) 25% 75%, var(--base, var(--ob-text-0)) 75%);
+}
+/* the 8 is near the bar's own ground: a hairline keeps its edge */
+#hud2-bar .hud2-ball.dark { box-shadow: inset 0 0 0 1px var(--ob-line-2); }
+#hud2-bar .hud2-ball::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: radial-gradient(circle at 35% 30%,
+    color-mix(in oklab, var(--ob-text-0) 55%, transparent), transparent 60%);
+}
+#hud2-bar .hud2-num {
+  width: 9px;
+  height: 9px;
+  border-radius: var(--ob-r-full);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--ob-text-0);
+  color: var(--ob-bg-0);
+  font-size: 6.75px;
+  font-weight: var(--ob-fw-bold);
+  line-height: var(--ob-lh-glyph);
+  font-variant-numeric: tabular-nums;
+}
+/* a pocketed ball: an empty ring with its number */
+#hud2-bar .hud2-ball.down {
+  background: none;
+  transform: scale(0.9167);
+  box-shadow: inset 0 0 0 1.125px color-mix(in oklab, var(--ob-text-0) 22%, transparent);
+}
+#hud2-bar .hud2-ball.down::after { display: none; }
+#hud2-bar .hud2-ball.down .hud2-num {
+  background: none;
+  font-weight: var(--ob-fw-semi);
+  color: color-mix(in oklab, var(--ob-text-0) 32%, transparent);
+}
+/* the ball on. 1.6 px, not the design's 1.5: Chrome rounds a line width
+   times the zoom down to whole px, so 1.5 drew one at the 4/3 step written
+   1.333333, a hair under 4/3; at 1.3333334 (hud.js) both draw 1, 2 and 3 at
+   the three steps on a 1x screen, and 1.6 draws 2 at the step either way */
+#hud2-bar .hud2-ball.on { outline: 1.6px solid var(--ob-accent); outline-offset: 1.875px; }
+
+/* ---- the prompt band: the state line, under the bar ---------------------- */
+/* the design's band sits 16 px under the bar's foot at the 4/3 step, 56 px
+   high, centred on the bar, its width fitting its words up to the bar's; one
+   line is the design, and a longer one wraps, never cut. Its ground is the
+   bar's, a radius step under. scorebar.js's fit reads its max-width and
+   min-height as one line's box */
+#hud2-band {
+  position: fixed;
+  top: 114px; /* the bar's top (30) and height (72), and 12 */
+  left: 0;
+  right: 0;
+  margin-inline: auto;
+  z-index: var(--ob-z-hud);
+  box-sizing: border-box;
+  width: fit-content;
+  max-width: 762px;
+  min-height: 42px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 0 18px;
+  border: 1px solid var(--ob-line-1);
+  border-radius: var(--ob-r-m);
+  background: var(--ob-glass-solid);
+  box-shadow: var(--ob-el-1);
+  font-family: var(--ob-font);
+  color: var(--ob-text-0);
+  text-align: center;
+  pointer-events: none; /* passive chrome: every press reaches the table */
+  user-select: none;
+}
+/* #state, moved in by hud.js, holds the label (.ob-title) and the hint with
+   its separator (.ob-body, one ink step down); the side panel's spacing and
+   two-line slot stay at home */
+#hud2-band #state {
+  margin: 0;
+  min-height: 0;
+  white-space: normal;
+  text-wrap: balance;
+}
+/* the transient hint, moved in by hud.js, takes the line for its life:
+   #state steps aside until the hint's exit lands (hud.js's display flip) */
+#hud2-band:has(> #hud-hint[style*="display: block"]) > #state { display: none; }
+/* the hint keeps its own type (hud.js) and leaves its banner box behind: the
+   band is its ground */
+#hud2-band #hud-hint {
+  position: static;
+  width: auto;
+  max-width: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+  box-shadow: none;
+}
+
+/* ---- the foul call: flow's foul banner as three lines under the bar ------ */
+/* hud.js draws it in #banner (setFoulCall), only where the bar shows with
+   its two plates (the fit keeps that bar clear of the toolbar and the side
+   panel, and the call is no wider than it). The
+   design's call hangs from the bar's foot at the 4/3 step, 760 px wide (570
+   here), its width fitting its words up to the bar's; they wrap, never cut.
+   It takes the band's place: the band's line meets it, so the fit stands the
+   band down while it shows, and the band stands back once it folds. Its
+   ground is the bar's with the danger line, open at the top where it meets
+   the bar's foot; the danger wash lies behind the foul and who played it, and
+   under a hairline the ball in hand and the seat it passes to take the band's
+   two roles. The foul word takes the danger ink */
+/* the marker hud.js reads before it draws the call: a stale sheet, without
+   the call's rules, has none, and there the foul keeps the banner */
+html.ob-hud2-bar { --hud2-call: 1; }
+html.ob-hud2-bar #banner.hud2-call {
+  top: 102px; /* the bar's top (30) and height (72): it meets the bar's foot */
+  box-sizing: border-box;
+  min-width: 570px;
+  max-width: 762px;
+  padding: 0;
+  border: 1px solid var(--ob-danger-line);
+  border-top: 0;
+  border-radius: 0 0 var(--ob-r-l) var(--ob-r-l);
+  background: var(--ob-glass-solid);
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+  box-shadow: var(--ob-el-1);
+  color: var(--ob-text-0);
+  text-align: center;
+}
+#banner.hud2-call .hud2-call-head {
+  padding: 20px 22px 4px;
+  background: var(--ob-danger-dim);
+}
+/* the mark before the foul: a ring with a cross on its centre */
+#banner.hud2-call .hud2-call-mark {
+  position: relative;
+  display: inline-block;
+  box-sizing: border-box;
+  width: 25.5px;
+  height: 25.5px;
+  margin-inline-end: 4px;
+  vertical-align: -4px;
+  border: 2px solid var(--ob-danger);
+  border-radius: var(--ob-r-full);
+}
+#banner.hud2-call .hud2-call-mark::before,
+#banner.hud2-call .hud2-call-mark::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 13px;
+  height: 2px;
+  margin: -1px 0 0 -6.5px;
+  border-radius: var(--ob-r-full);
+  background: var(--ob-danger);
+  transform: rotate(45deg);
+}
+#banner.hud2-call .hud2-call-mark::after { transform: rotate(-45deg); }
+#banner.hud2-call .hud2-call-foul { color: var(--ob-danger-text); }
+/* the banner's display tracking (.ob-banner) stays on the first line: the
+   body and title roles under it keep their own, as they do in the band */
+#banner.hud2-call :is(.hud2-call-who, .hud2-call-next) { letter-spacing: normal; }
+#banner.hud2-call .hud2-call-next {
+  margin: 12px 22px 0;
+  padding: 20px 0;
+  border-top: 1px solid var(--ob-line-0);
+}
+#banner.hud2-call .hud2-call-dot {
+  display: inline-block;
+  width: 7.5px;
+  height: 7.5px;
+  margin-inline-end: 7.5px;
+  vertical-align: 2px;
+  border-radius: var(--ob-r-full);
+  background: var(--ob-accent);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  #hud2-bar .hud2-plate {
+    transition: background-color var(--ob-t-med) var(--ob-ease), border-color var(--ob-t-med) var(--ob-ease);
+  }
+}
+/* a coarse pointer's screen keeps its own layout */
+@media (pointer: coarse) { #hud2-bar, #hud2-band { display: none; } }
+
+/* while the bar shows (scorebar.js sets the classes from its fit), the side
+   panel's title and, with the balls, #rack step aside */
+html.ob-hud2-bar #hud h1[data-i18n] { display: none; }
+html.ob-hud2-bar.ob-hud2-bar-rack #rack { display: none; }
